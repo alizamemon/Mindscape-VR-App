@@ -1,0 +1,53 @@
+final Map<String, List<Map<String, Object>>> questionBank = {
+  // Jungle Quest
+  'Jungle Quest-Level 2': [
+    {"question": "Which animal roars?", "options": ["Lion", "Cow", "Cat", "Goat"], "answer": "Lion"},
+    {"question": "Which one is a bird?", "options": ["Crow", "Tiger", "Fox", "Dog"], "answer": "Crow"},
+    {"question": "Which letter starts the word 'Dog'?", "options": ["B", "D", "F", "G"], "answer": "D"},
+    {"question": "Which is a capital letter?", "options": ["a", "b", "C", "d"], "answer": "C"},
+    {"question": "Which is a wild animal?", "options": ["Lion", "Dog", "Cow", "Sheep"], "answer": "Lion"},
+    {"question": "What letter comes after A?", "options": ["B", "C", "D", "E"], "answer": "B"},
+    {"question": "What comes before C?", "options": ["A", "B", "D", "E"], "answer": "B"},
+    {"question": "What do frogs do?", "options": ["Hop", "Fly", "Run", "Swim"], "answer": "Hop"},
+    {"question": "Which animal barks?", "options": ["Dog", "Horse", "Duck", "Cat"], "answer": "Dog"},
+    {"question": "Choose a letter in the word 'Cat'", "options": ["A", "O", "U", "E"], "answer": "A"},
+  ],
+  'Jungle Quest-Level 3': [
+    {"question": "How many legs does a spider have?", "options": ["6", "8", "10", "4"], "answer": "8"},
+    {"question": "Which of these is not an insect?", "options": ["Bee", "Butterfly", "Frog", "Ant"], "answer": "Frog"},
+    {"question": "Where do birds lay eggs?", "options": ["Nest", "Ground", "Water", "Cave"], "answer": "Nest"},
+    {"question": "Which one has feathers?", "options": ["Bird", "Cat", "Dog", "Elephant"], "answer": "Bird"},
+    {"question": "How do snakes move?", "options": ["Slither", "Hop", "Walk", "Fly"], "answer": "Slither"},
+    {"question": "Which one is a reptile?", "options": ["Snake", "Cow", "Dog", "Monkey"], "answer": "Snake"},
+    {"question": "Which of these is not a mammal?", "options": ["Elephant", "Lion", "Fish", "Cat"], "answer": "Fish"},
+    {"question": "Which animal is known as 'King of Jungle'?", "options": ["Lion", "Tiger", "Elephant", "Bear"], "answer": "Lion"},
+    {"question": "Where do fish live?", "options": ["Water", "Land", "Sky", "Tree"], "answer": "Water"},
+    {"question": "What do bees make?", "options": ["Honey", "Milk", "Wool", "Bread"], "answer": "Honey"},
+  ],
+
+  // Solar Space
+  'Solar Space-Level 2': [
+    {"question": "Which planet is closest to the Sun?", "options": ["Mercury", "Earth", "Venus", "Mars"], "answer": "Mercury"},
+    {"question": "Which one is a star?", "options": ["Sun", "Earth", "Moon", "Mars"], "answer": "Sun"},
+    {"question": "Which planet do we live on?", "options": ["Mars", "Jupiter", "Earth", "Venus"], "answer": "Earth"},
+    {"question": "Which planet is red?", "options": ["Saturn", "Mars", "Venus", "Mercury"], "answer": "Mars"},
+    {"question": "Which planet has rings?", "options": ["Saturn", "Earth", "Mars", "Venus"], "answer": "Saturn"},
+    {"question": "Which of these is not a planet?", "options": ["Sun", "Mars", "Venus", "Jupiter"], "answer": "Sun"},
+    {"question": "What shines in the day?", "options": ["Sun", "Moon", "Stars", "Earth"], "answer": "Sun"},
+    {"question": "Which planet is known for life?", "options": ["Earth", "Jupiter", "Mars", "Pluto"], "answer": "Earth"},
+    {"question": "Which planet is second from the Sun?", "options": ["Mercury", "Venus", "Earth", "Mars"], "answer": "Venus"},
+    {"question": "What do we call the big bright object we see in the sky during the day?", "options": ["Sun", "Star", "Planet", "Moon"], "answer": "Sun"},
+  ],
+  'Solar Space-Level 3': [
+    {"question": "What is the largest planet?", "options": ["Mars", "Jupiter", "Saturn", "Earth"], "answer": "Jupiter"},
+    {"question": "Which planet has the most moons?", "options": ["Jupiter", "Earth", "Venus", "Mars"], "answer": "Jupiter"},
+    {"question": "What causes day and night?", "options": ["Earth's rotation", "Moon's orbit", "Sun's movement", "Clouds"], "answer": "Earth's rotation"},
+    {"question": "Which planet is known as the 'Blue Planet'?", "options": ["Earth", "Neptune", "Uranus", "Venus"], "answer": "Earth"},
+    {"question": "What is the hottest planet?", "options": ["Venus", "Mercury", "Mars", "Jupiter"], "answer": "Venus"},
+    {"question": "Which planet is tilted and spins sideways?", "options": ["Uranus", "Neptune", "Saturn", "Earth"], "answer": "Uranus"},
+    {"question": "What is a comet mostly made of?", "options": ["Ice and dust", "Rock and metal", "Gas and light", "Fire"], "answer": "Ice and dust"},
+    {"question": "What orbits a planet?", "options": ["Moon", "Star", "Sun", "Asteroid"], "answer": "Moon"},
+    {"question": "Which planet is farthest from the Sun?", "options": ["Neptune", "Mars", "Jupiter", "Saturn"], "answer": "Neptune"},
+    {"question": "What does the moon do?", "options": ["Orbits Earth", "Shines on its own", "Is a planet", "Eats stars"], "answer": "Orbits Earth"},
+  ],
+};
